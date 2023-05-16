@@ -2,7 +2,7 @@
 
 ## Introduction  
 
-Using GitHub, you can create repositories to store and organize your code, documentation, and project related files. You can easily manage, collaborate and share your codes and files using the repositories. GitHub repositories offer a centralized location for teams to work on a project together, track changes and contributions, and share the work with the wider community.
+You can create repositories to store and organize your code, documentation, and project related files. GitHub repositories offer a centralized location for teams to work on a project together, track changes and contributions, and share the work with the wider community. You can easily manage, collaborate and share your codes and files using the repositories. 
 
 In this document, you will learn how to create a repository using your GitHub account.
 
